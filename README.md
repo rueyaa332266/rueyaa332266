@@ -1,5 +1,5 @@
 ## Hi there! 👋
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=rueyaa332266&count_private=true&show_icons=true&theme=merko)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=rueyaa332266)](https://github.com/stats-organization/github-stats-extended)
 
 ## 📚
 A Taiwanese SET (Software Engineer in Test) working in Tokyo. 
